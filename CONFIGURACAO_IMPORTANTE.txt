@@ -1,0 +1,8 @@
+Se continuar aparecendo auth/configuration-not-found:
+1. Abra Firebase Console.
+2. Projeto: cardapio-a-la-tree.
+3. Authentication -> Get Started.
+4. Ative Email/Password.
+5. Salve.
+
+O código foi configurado com as credenciais enviadas pelo usuário.
